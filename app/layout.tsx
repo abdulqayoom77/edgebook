@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Trade Journal — Multi-Asset SMC Backtesting",
-  description: "Structured SMC backtesting and trade journal for gold, forex, crypto, and indices",
+  title: "Edgebook — Multi-Asset Trading Journal",
+  description: "Trading journal and backtesting workbench for stocks, crypto, forex, gold, and indices",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

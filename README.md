@@ -1,6 +1,6 @@
-# Gold Journal
+# Edgebook
 
-A multi-asset trade journal and SMC backtesting workbench. Log every setup as structured data, then see which
+A multi-asset trading journal and backtesting workbench for stocks, crypto, forex, gold and indices. Log every setup as structured data, then see which
 conditions, sessions and habits actually make money.
 
 **Highlights**

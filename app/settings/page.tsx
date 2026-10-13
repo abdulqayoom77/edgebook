@@ -41,7 +41,7 @@ export default function SettingsPage() {
   }
 
   function exportJson() {
-    downloadJson("gold-journal-export.json", {
+    downloadJson("edgebook-export.json", {
       version: 2,
       trades,
       backtests,

@@ -30,12 +30,12 @@ export function Sidebar() {
       )}
     >
       <div className="h-12 flex items-center px-3 border-b border-border shrink-0">
-        <span className="h-6 w-6 shrink-0 rounded-md bg-gradient-to-br from-gold to-amber shadow-[0_0_14px_-2px_rgba(232,185,35,0.6)] flex items-center justify-center text-[11px] font-black text-black max-md:mx-auto">
-          G
+        <span className="h-6 w-6 shrink-0 rounded-md bg-gradient-to-br from-accent to-gold shadow-[0_0_14px_-2px_rgba(99,102,241,0.6)] flex items-center justify-center text-[11px] font-black text-black max-md:mx-auto">
+          E
         </span>
         {!collapsed && (
           <span className="ml-2 text-sm font-semibold tracking-tight text-foreground truncate max-md:hidden">
-            GOLD JOURNAL
+            EDGEBOOK
           </span>
         )}
         <button
